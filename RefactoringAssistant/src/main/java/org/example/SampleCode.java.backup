@@ -1,0 +1,19 @@
+package org.example;
+
+public class SampleCode {
+
+    public void refactored_oldMethodName() {
+        System.out.println("This method has a bad name");
+    }
+
+    public void refactored_anotherBadName() {
+        int x = 10;
+        int y = 20;
+        int sum = x + y;
+        System.out.println("Sum: " + sum);
+    }
+
+    public void refactored_hello() {
+        System.out.println("Hello World!");
+    }
+}
